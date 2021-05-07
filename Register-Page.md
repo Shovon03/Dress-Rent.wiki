@@ -1,0 +1,1 @@
+![](https://github.com/Shovon03/Dress-Rent/blob/main/wiki%20image/reg%20page.png)
